@@ -20,7 +20,10 @@ class Decrements extends CartEvent{
 class RemoveItem extends CartEvent {
   final int index;
   RemoveItem({required this.index});
+<<<<<<< HEAD
 }
 class ClearCart extends CartEvent{
   
+=======
+>>>>>>> 3d90afdbb52cea255554aa2b46bff6076dbd25cb
 }

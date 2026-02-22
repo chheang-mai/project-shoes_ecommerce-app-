@@ -3,7 +3,10 @@
 #
 
 list(APPEND FLUTTER_PLUGIN_LIST
+<<<<<<< HEAD
   cloud_firestore
+=======
+>>>>>>> 3d90afdbb52cea255554aa2b46bff6076dbd25cb
   firebase_auth
   firebase_core
   geolocator_windows

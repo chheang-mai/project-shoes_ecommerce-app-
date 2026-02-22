@@ -12,7 +12,11 @@ class SplashScreen extends StatefulWidget {
 }
 
 class _SplashScreenState extends State<SplashScreen> {
+<<<<<<< HEAD
   
+=======
+  final SaveLogin saveLogin = SaveLogin();
+>>>>>>> 3d90afdbb52cea255554aa2b46bff6076dbd25cb
 
   @override
   void initState() {
@@ -21,6 +25,7 @@ class _SplashScreenState extends State<SplashScreen> {
   }
 
   Future<void> _navigate() async {
+<<<<<<< HEAD
   await Future.delayed(const Duration(seconds: 2));
   if (!mounted) return;
 
@@ -30,6 +35,21 @@ class _SplashScreenState extends State<SplashScreen> {
   );
 }
 
+=======
+    await Future.delayed(const Duration(seconds: 2));
+
+    final isLoggedIn = await saveLogin.isLoggedIn();
+
+    if (!mounted) return; // 🔑 important
+
+    Navigator.pushReplacement(
+      context,
+      MaterialPageRoute(
+        builder: (_) => isLoggedIn ? BottomNavbarScreen() : RegisterSreen(),
+      ),
+    );
+  }
+>>>>>>> 3d90afdbb52cea255554aa2b46bff6076dbd25cb
 
   @override
   Widget build(BuildContext context) {
@@ -46,6 +66,7 @@ class _SplashScreenState extends State<SplashScreen> {
         child: Column(
           children: [
             const SizedBox(height: 130),
+<<<<<<< HEAD
             Image.asset("assets/images/logoShoes.png"),
             const SizedBox(height: 20),
             Center(
@@ -54,6 +75,16 @@ class _SplashScreenState extends State<SplashScreen> {
                 style: TextStyle(
                   fontSize: 35,
                   color: Colors.white,
+=======
+            Image.asset("assets/images/logoComputer.png"),
+            const SizedBox(height: 20),
+            Center(
+              child: Text(
+                "Ecommerce Shoese",
+                style: TextStyle(
+                  fontSize: 35,
+                  color: Color(Colorr.primaryColorLitter),
+>>>>>>> 3d90afdbb52cea255554aa2b46bff6076dbd25cb
                   fontWeight: FontWeight.bold,
                 ),
               ),

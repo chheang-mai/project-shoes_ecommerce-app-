@@ -12,6 +12,7 @@
           "package_name": "com.example.computer_store"
         }
       },
+<<<<<<< HEAD
       "oauth_client": [
         {
           "client_id": "1055847302914-37rkk39jkutfeiod8i5q6kshi2nmutbq.apps.googleusercontent.com",
@@ -26,6 +27,9 @@
           "client_type": 3
         }
       ],
+=======
+      "oauth_client": [],
+>>>>>>> 3d90afdbb52cea255554aa2b46bff6076dbd25cb
       "api_key": [
         {
           "current_key": "AIzaSyBAGm_O36jC0lD2j8svnGJIGwQ8mS5nwzc"
@@ -33,12 +37,16 @@
       ],
       "services": {
         "appinvite_service": {
+<<<<<<< HEAD
           "other_platform_oauth_client": [
             {
               "client_id": "1055847302914-i2drf36qjbts6e0dn48naltlnjqkg648.apps.googleusercontent.com",
               "client_type": 3
             }
           ]
+=======
+          "other_platform_oauth_client": []
+>>>>>>> 3d90afdbb52cea255554aa2b46bff6076dbd25cb
         }
       }
     }

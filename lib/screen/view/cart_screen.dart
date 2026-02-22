@@ -19,7 +19,11 @@ class CartScreen extends StatelessWidget {
         centerTitle: true,
         title: const Text(
           "My Cart",
+<<<<<<< HEAD
           style: TextStyle(fontSize: 20, fontWeight: FontWeight.w600),
+=======
+          style: TextStyle(fontWeight: FontWeight.w600),
+>>>>>>> 3d90afdbb52cea255554aa2b46bff6076dbd25cb
         ),
         actions: [
           Container(
@@ -303,7 +307,11 @@ class CartScreen extends StatelessWidget {
                           child: Text(
                             "Check out",
                             style: TextStyle(
+<<<<<<< HEAD
                               color: Colors.white,
+=======
+                              color: Color(Colorr.primaryColorLitter),
+>>>>>>> 3d90afdbb52cea255554aa2b46bff6076dbd25cb
                               fontSize: 16,
                               fontWeight: FontWeight.w700,
                             ),

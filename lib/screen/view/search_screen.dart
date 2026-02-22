@@ -100,6 +100,13 @@ class _SearchScreenState extends State<SearchScreen> {
                       padding: const EdgeInsets.fromLTRB(16, 10, 16, 12),
                       child: Row(
                         children: [
+<<<<<<< HEAD
+=======
+                          _GlassRoundButton(
+                            icon: Icons.arrow_back,
+                            onTap: () => Navigator.pop(context),
+                          ),
+>>>>>>> 3d90afdbb52cea255554aa2b46bff6076dbd25cb
                           const SizedBox(width: 12),
                           const Expanded(
                             child: Text(
@@ -388,7 +395,10 @@ class _SortMenu extends StatelessWidget {
   }
 }
 
+<<<<<<< HEAD
 // ignore: unused_element
+=======
+>>>>>>> 3d90afdbb52cea255554aa2b46bff6076dbd25cb
 class _GlassRoundButton extends StatelessWidget {
   final IconData icon;
   final VoidCallback onTap;

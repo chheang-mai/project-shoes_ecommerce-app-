@@ -173,7 +173,10 @@ class _HomeScreenState extends State<HomeScreen> {
                           ),
                           const SizedBox(width: 12),
                           Container(
+<<<<<<< HEAD
                             // margin: EdgeInsets.only(),
+=======
+>>>>>>> 3d90afdbb52cea255554aa2b46bff6076dbd25cb
                             height: 52,
                             width: 52,
                             decoration: BoxDecoration(
@@ -198,7 +201,11 @@ class _HomeScreenState extends State<HomeScreen> {
 
                   // ===== Brand Chips =====
                   SliverToBoxAdapter(
+<<<<<<< HEAD
                     child: Container(
+=======
+                    child: SizedBox(
+>>>>>>> 3d90afdbb52cea255554aa2b46bff6076dbd25cb
                       height: 44,
                       child: ListView.separated(
                         padding: const EdgeInsets.symmetric(horizontal: 16),
@@ -258,7 +265,11 @@ class _HomeScreenState extends State<HomeScreen> {
                     ),
                   ),
 
+<<<<<<< HEAD
                   SliverToBoxAdapter(child: SizedBox(height: 12)),
+=======
+                  const SliverToBoxAdapter(child: SizedBox(height: 12)),
+>>>>>>> 3d90afdbb52cea255554aa2b46bff6076dbd25cb
 
                   // ===== Title row =====
                   SliverToBoxAdapter(
@@ -563,9 +574,12 @@ class _ProductCard extends StatelessWidget {
                                   icon: isFav
                                       ? Icons.favorite
                                       : Icons.favorite_border,
+<<<<<<< HEAD
                                   color: isFav 
                                       ?Colors.red
                                       :Colors.white,
+=======
+>>>>>>> 3d90afdbb52cea255554aa2b46bff6076dbd25cb
                                 ),
                               );
                             },
@@ -637,8 +651,12 @@ class _ProductCard extends StatelessWidget {
 
 class _GlassIcon extends StatelessWidget {
   final IconData icon;
+<<<<<<< HEAD
   final Color color;
   const _GlassIcon({required this.icon, required this.color});
+=======
+  const _GlassIcon({required this.icon});
+>>>>>>> 3d90afdbb52cea255554aa2b46bff6076dbd25cb
 
   @override
   Widget build(BuildContext context) {
@@ -654,7 +672,11 @@ class _GlassIcon extends StatelessWidget {
             borderRadius: BorderRadius.circular(999),
             border: Border.all(color: Colors.white.withOpacity(.18)),
           ),
+<<<<<<< HEAD
           child: Icon(icon, color: Color(Colorr.primaryColorBlue), size: 18),
+=======
+          child: Icon(icon, color: Colors.white, size: 18),
+>>>>>>> 3d90afdbb52cea255554aa2b46bff6076dbd25cb
         ),
       ),
     );

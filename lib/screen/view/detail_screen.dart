@@ -311,6 +311,7 @@ class DetailScreen extends StatelessWidget {
                                         ),
                                       ),
                                     );
+<<<<<<< HEAD
                                     ScaffoldMessenger.of(context).showSnackBar(
                                       SnackBar(
                                         content: Text("Added to cart successfully"),
@@ -318,6 +319,8 @@ class DetailScreen extends StatelessWidget {
                                         behavior: SnackBarBehavior.floating,
                                       ),
                                     );
+=======
+>>>>>>> 3d90afdbb52cea255554aa2b46bff6076dbd25cb
                                     Navigator.pop(context);
                                   }
                                 : null,
@@ -364,7 +367,10 @@ class _GlassRoundButton extends StatelessWidget {
   const _GlassRoundButton({
     required this.icon,
     required this.onTap,
+<<<<<<< HEAD
     // ignore: unused_element_parameter
+=======
+>>>>>>> 3d90afdbb52cea255554aa2b46bff6076dbd25cb
     this.iconColor,
   });
 

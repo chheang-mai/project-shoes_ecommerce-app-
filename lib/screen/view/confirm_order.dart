@@ -1,5 +1,8 @@
 import 'package:computer_store/screen/view/payment_screen.dart';
+<<<<<<< HEAD
 import 'package:computer_store/theme/colors.dart';
+=======
+>>>>>>> 3d90afdbb52cea255554aa2b46bff6076dbd25cb
 import 'package:flutter/material.dart';
 import 'package:google_maps_flutter/google_maps_flutter.dart';
 import 'package:geocoding/geocoding.dart';
@@ -10,6 +13,7 @@ import 'package:http/http.dart' as http;
 import 'package:flutter_polyline_points/flutter_polyline_points.dart';
 
 /* =========================
+<<<<<<< HEAD
    COLOR CLASS
 ========================= */
 // class Colorr {
@@ -17,6 +21,8 @@ import 'package:flutter_polyline_points/flutter_polyline_points.dart';
 // }
 
 /* =========================
+=======
+>>>>>>> 3d90afdbb52cea255554aa2b46bff6076dbd25cb
    SHOP MODEL
 ========================= */
 class Shop {
@@ -43,7 +49,11 @@ class Shop {
    CONFIRM ORDER PAGE
 ========================= */
 class ConfirmOrder extends StatefulWidget {
+<<<<<<< HEAD
   final double total;
+=======
+ final double total;
+>>>>>>> 3d90afdbb52cea255554aa2b46bff6076dbd25cb
   const ConfirmOrder({super.key, required this.total});
 
   @override
@@ -170,10 +180,14 @@ class _ConfirmOrderState extends State<ConfirmOrder> {
               padding: const EdgeInsets.fromLTRB(20, 24, 20, 24),
               decoration: BoxDecoration(
                 gradient: LinearGradient(
+<<<<<<< HEAD
                   colors: [
                     Color(Colorr.primaryColorBlue),
                     Color(Colorr.primaryColorBlue).withOpacity(0.8),
                   ],
+=======
+                  colors: [Colors.blue[700]!, Colors.blue[500]!],
+>>>>>>> 3d90afdbb52cea255554aa2b46bff6076dbd25cb
                   begin: Alignment.topLeft,
                   end: Alignment.bottomRight,
                 ),
@@ -257,7 +271,11 @@ class _ConfirmOrderState extends State<ConfirmOrder> {
                         borderRadius: BorderRadius.circular(16),
                         border: Border.all(
                           color: selectedAddress.isNotEmpty
+<<<<<<< HEAD
                               ? Color(Colorr.primaryColorBlue)
+=======
+                              ? Colors.blue[700]!
+>>>>>>> 3d90afdbb52cea255554aa2b46bff6076dbd25cb
                               : Colors.grey[300]!,
                           width: selectedAddress.isNotEmpty ? 2 : 1,
                         ),
@@ -280,7 +298,11 @@ class _ConfirmOrderState extends State<ConfirmOrder> {
                                 padding: const EdgeInsets.all(10),
                                 decoration: BoxDecoration(
                                   color: selectedAddress.isNotEmpty
+<<<<<<< HEAD
                                       ? Color(Colorr.primaryColorBlue).withOpacity(0.1)
+=======
+                                      ? Colors.blue[50]
+>>>>>>> 3d90afdbb52cea255554aa2b46bff6076dbd25cb
                                       : Colors.grey[100],
                                   borderRadius: BorderRadius.circular(10),
                                 ),
@@ -289,7 +311,11 @@ class _ConfirmOrderState extends State<ConfirmOrder> {
                                       ? Icons.check_circle
                                       : Icons.add_location,
                                   color: selectedAddress.isNotEmpty
+<<<<<<< HEAD
                                       ? Color(Colorr.primaryColorBlue)
+=======
+                                      ? Colors.blue[700]
+>>>>>>> 3d90afdbb52cea255554aa2b46bff6076dbd25cb
                                       : Colors.grey[600],
                                   size: 24,
                                 ),
@@ -405,7 +431,11 @@ class _ConfirmOrderState extends State<ConfirmOrder> {
                                           padding: const EdgeInsets.symmetric(
                                               horizontal: 8, vertical: 2),
                                           decoration: BoxDecoration(
+<<<<<<< HEAD
                                             color: Color(Colorr.primaryColorBlue).withOpacity(0.1),
+=======
+                                            color: Colors.blue[50],
+>>>>>>> 3d90afdbb52cea255554aa2b46bff6076dbd25cb
                                             borderRadius:
                                                 BorderRadius.circular(4),
                                           ),
@@ -413,7 +443,11 @@ class _ConfirmOrderState extends State<ConfirmOrder> {
                                             selectedShop!.type,
                                             style: TextStyle(
                                               fontSize: 12,
+<<<<<<< HEAD
                                               color: Color(Colorr.primaryColorBlue),
+=======
+                                              color: Colors.blue[700],
+>>>>>>> 3d90afdbb52cea255554aa2b46bff6076dbd25cb
                                             ),
                                           ),
                                         ),
@@ -433,7 +467,11 @@ class _ConfirmOrderState extends State<ConfirmOrder> {
                                 child: Row(
                                   children: [
                                     Icon(Icons.route,
+<<<<<<< HEAD
                                         size: 20, color: Color(Colorr.primaryColorBlue)),
+=======
+                                        size: 20, color: Colors.blue[700]),
+>>>>>>> 3d90afdbb52cea255554aa2b46bff6076dbd25cb
                                     const SizedBox(width: 8),
                                     Column(
                                       crossAxisAlignment:
@@ -451,7 +489,11 @@ class _ConfirmOrderState extends State<ConfirmOrder> {
                                           style: TextStyle(
                                             fontSize: 16,
                                             fontWeight: FontWeight.w600,
+<<<<<<< HEAD
                                             color: Color(Colorr.primaryColorBlue),
+=======
+                                            color: Colors.blue[700],
+>>>>>>> 3d90afdbb52cea255554aa2b46bff6076dbd25cb
                                           ),
                                         ),
                                       ],
@@ -561,18 +603,30 @@ class _ConfirmOrderState extends State<ConfirmOrder> {
         child: ElevatedButton(
           onPressed: selectedAddress.isNotEmpty
               ? () {
+<<<<<<< HEAD
                   // Navigate to PaymentScreen
+=======
+                  // Navigate to PaymentMethodd - Replace with your actual navigation
+>>>>>>> 3d90afdbb52cea255554aa2b46bff6076dbd25cb
                   Navigator.push(
                     context,
                     MaterialPageRoute(
                       builder: (context) =>
+<<<<<<< HEAD
                           PaymentScreen(totalAmount: widget.total),
+=======
+                          PaymentScreen(totalAmount: widget.total,),
+>>>>>>> 3d90afdbb52cea255554aa2b46bff6076dbd25cb
                     ),
                   );
                 }
               : null,
           style: ElevatedButton.styleFrom(
+<<<<<<< HEAD
             backgroundColor: Color(Colorr.primaryColorBlue),
+=======
+            backgroundColor: Colors.blue[700],
+>>>>>>> 3d90afdbb52cea255554aa2b46bff6076dbd25cb
             disabledBackgroundColor: Colors.grey[300],
             padding: const EdgeInsets.symmetric(vertical: 16),
             shape: RoundedRectangleBorder(
@@ -987,14 +1041,22 @@ class _LocationPickerState extends State<LocationPicker> {
                             padding: const EdgeInsets.symmetric(
                                 horizontal: 8, vertical: 2),
                             decoration: BoxDecoration(
+<<<<<<< HEAD
                               color: Color(Colorr.primaryColorBlue).withOpacity(0.1),
+=======
+                              color: Colors.blue[50],
+>>>>>>> 3d90afdbb52cea255554aa2b46bff6076dbd25cb
                               borderRadius: BorderRadius.circular(4),
                             ),
                             child: Text(
                               shop.type,
                               style: TextStyle(
                                 fontSize: 12,
+<<<<<<< HEAD
                                 color: Color(Colorr.primaryColorBlue),
+=======
+                                color: Colors.blue[700],
+>>>>>>> 3d90afdbb52cea255554aa2b46bff6076dbd25cb
                               ),
                             ),
                           ),
@@ -1032,19 +1094,31 @@ class _LocationPickerState extends State<LocationPicker> {
                   child: Container(
                     padding: const EdgeInsets.all(12),
                     decoration: BoxDecoration(
+<<<<<<< HEAD
                       color: Color(Colorr.primaryColorBlue).withOpacity(0.1),
+=======
+                      color: Colors.blue[50],
+>>>>>>> 3d90afdbb52cea255554aa2b46bff6076dbd25cb
                       borderRadius: BorderRadius.circular(8),
                     ),
                     child: Column(
                       children: [
+<<<<<<< HEAD
                         Icon(Icons.route, color: Color(Colorr.primaryColorBlue)),
+=======
+                        Icon(Icons.route, color: Colors.blue[700]),
+>>>>>>> 3d90afdbb52cea255554aa2b46bff6076dbd25cb
                         const SizedBox(height: 4),
                         Text(
                           '${distance.toStringAsFixed(1)} km',
                           style: TextStyle(
                             fontSize: 16,
                             fontWeight: FontWeight.bold,
+<<<<<<< HEAD
                             color: Color(Colorr.primaryColorBlue),
+=======
+                            color: Colors.blue[700],
+>>>>>>> 3d90afdbb52cea255554aa2b46bff6076dbd25cb
                           ),
                         ),
                         Text(
@@ -1426,7 +1500,11 @@ class _LocationPickerState extends State<LocationPicker> {
                       height: 24,
                       child: CircularProgressIndicator(strokeWidth: 2),
                     )
+<<<<<<< HEAD
                   : Icon(Icons.my_location, color: Color(Colorr.primaryColorBlue)),
+=======
+                  : Icon(Icons.my_location, color: Colors.blue[700]),
+>>>>>>> 3d90afdbb52cea255554aa2b46bff6076dbd25cb
             ),
           ),
 
@@ -1443,7 +1521,11 @@ class _LocationPickerState extends State<LocationPicker> {
                   },
                   backgroundColor: Colors.white,
                   elevation: 4,
+<<<<<<< HEAD
                   child: Icon(Icons.add, color: Color(Colorr.primaryColorBlue)),
+=======
+                  child: Icon(Icons.add, color: Colors.blue[700]),
+>>>>>>> 3d90afdbb52cea255554aa2b46bff6076dbd25cb
                 ),
                 const SizedBox(height: 8),
                 FloatingActionButton.small(
@@ -1453,7 +1535,11 @@ class _LocationPickerState extends State<LocationPicker> {
                   },
                   backgroundColor: Colors.white,
                   elevation: 4,
+<<<<<<< HEAD
                   child: Icon(Icons.remove, color: Color(Colorr.primaryColorBlue)),
+=======
+                  child: Icon(Icons.remove, color: Colors.blue[700]),
+>>>>>>> 3d90afdbb52cea255554aa2b46bff6076dbd25cb
                 ),
               ],
             ),
@@ -1499,11 +1585,19 @@ class _LocationPickerState extends State<LocationPicker> {
                       Container(
                         padding: const EdgeInsets.all(10),
                         decoration: BoxDecoration(
+<<<<<<< HEAD
                           color: Color(Colorr.primaryColorBlue).withOpacity(0.1),
                           borderRadius: BorderRadius.circular(10),
                         ),
                         child: Icon(Icons.location_on,
                             color: Color(Colorr.primaryColorBlue), size: 24),
+=======
+                          color: Colors.blue[50],
+                          borderRadius: BorderRadius.circular(10),
+                        ),
+                        child: Icon(Icons.location_on,
+                            color: Colors.blue[700], size: 24),
+>>>>>>> 3d90afdbb52cea255554aa2b46bff6076dbd25cb
                       ),
                       const SizedBox(width: 12),
                       Expanded(
@@ -1635,7 +1729,11 @@ class _LocationPickerState extends State<LocationPicker> {
                           icon: const Icon(Icons.check),
                           label: const Text("Confirm Location"),
                           style: ElevatedButton.styleFrom(
+<<<<<<< HEAD
                             backgroundColor: Color(Colorr.primaryColorBlue),
+=======
+                            backgroundColor: Colors.blue[700],
+>>>>>>> 3d90afdbb52cea255554aa2b46bff6076dbd25cb
                             foregroundColor: Colors.white,
                             padding: const EdgeInsets.symmetric(vertical: 14),
                             shape: RoundedRectangleBorder(

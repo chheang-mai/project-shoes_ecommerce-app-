@@ -22,10 +22,17 @@ class ProfileScreen extends StatelessWidget {
               // ===== Top Bar =====
               Row(
                 children: [
+<<<<<<< HEAD
                   // _GlassIconBtn(
                   //   icon: Icons.arrow_back,
                   //   onTap: () => Navigator.pop(context),
                   // ),
+=======
+                  _GlassIconBtn(
+                    icon: Icons.arrow_back,
+                    onTap: () => Navigator.pop(context),
+                  ),
+>>>>>>> 3d90afdbb52cea255554aa2b46bff6076dbd25cb
                   const SizedBox(width: 12),
                   const Expanded(
                     child: Text(

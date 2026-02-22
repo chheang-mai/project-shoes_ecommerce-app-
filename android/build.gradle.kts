@@ -3,7 +3,11 @@ plugins {
 
   // Add the dependency for the Google services Gradle plugin
   id("com.google.gms.google-services") version "4.4.4" apply false
+<<<<<<< HEAD
 
+=======
+    
+>>>>>>> 3d90afdbb52cea255554aa2b46bff6076dbd25cb
 }
 allprojects {
     repositories {
